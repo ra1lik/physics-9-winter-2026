@@ -641,7 +641,7 @@
       '<line x1="573" y1="109" x2="540" y2="117" stroke="var(--diag-red)" stroke-width="2" marker-end="url(#d12-red)"/>' +
       '<circle cx="404" cy="158" r="5" fill="var(--diag-green)"/>' +
       '<line x1="409" y1="156" x2="442" y2="145" stroke="var(--diag-red)" stroke-width="2" marker-end="url(#d12-red)"/>' +
-      svgText(490, 224, 'g(h) = G·M_{З} / (R_{З} + h)²', 'var(--text-secondary)', 'middle', 12.5) +
+      svgText(490, 224, 'g(h) = G·M_{З} / (R_{З} + h)^{2}', 'var(--text-secondary)', 'middle', 12.5) +
       '</svg>' +
       '</div>';
   }

@@ -177,7 +177,7 @@
     var isStudied = !!state.studied[String(t.id)];
     var blocksHtml = t.blocks.map(function (b) {
       return '<article class="card">' +
-        '<h3 class="card-title">' + escapeHtml(b.title) + '</h3>' +
+        '<h3 class="card-title">' + b.title + '</h3>' +
         '<div class="card-body">' + b.body + '</div>' +
         '</article>';
     }).join('');
@@ -192,8 +192,8 @@
     var problemsHtml = t.problems.map(function (pr, idx) {
       return '<article class="problem-card">' +
         '<div class="problem-head">' +
-        '<h3 class="problem-title">' + escapeHtml(pr.title) + '</h3>' +
-        '<span class="problem-level ' + pr.levelClass + '">' + escapeHtml(pr.level) + '</span>' +
+        '<h3 class="problem-title">' + pr.title + '</h3>' +
+        '<span class="problem-level ' + pr.levelClass + '">' + pr.level + '</span>' +
         '</div>' +
         '<p class="problem-statement">' + pr.statement + '</p>' +
         '<button type="button" class="problem-toggle" data-sol-idx="' + idx + '" aria-expanded="false">Показать решение</button>' +
@@ -213,18 +213,18 @@
       '<div class="ticket-meta-row">' +
       '<div class="ticket-badges">' +
       '<span class="ticket-code">Билет ' + pad2(t.id) + '</span>' +
-      '<span class="section-tag">' + escapeHtml(t.section) + '</span>' +
+      '<span class="section-tag">' + t.section + '</span>' +
       '</div>' +
       '<button type="button" class="btn' + (isStudied ? ' btn-ok' : '') + '" id="study-toggle-btn">' +
       ICONS.check + '<span>' + (isStudied ? 'Билет изучен' : 'Отметить как изученный') + '</span>' +
       '</button>' +
       '</div>' +
-      '<h1 class="ticket-title">' + escapeHtml(t.title) + '</h1>' +
+      '<h1 class="ticket-title">' + t.title + '</h1>' +
       '<div class="official-prompt">' +
       '<div class="official-prompt-label">Вопрос к экзамену (список Лицея, зимняя сессия 2026–2027)</div>' +
-      '<div class="official-prompt-text">' + escapeHtml(t.officialQuestion) + '</div>' +
+      '<div class="official-prompt-text">' + t.officialQuestion + '</div>' +
       '</div>' +
-      '<p class="goal-line"><strong>Что важно понять:</strong> ' + escapeHtml(t.goal) + '</p>' +
+      '<p class="goal-line"><strong>Что важно понять:</strong> ' + t.goal + '</p>' +
       '</header>' +
 
       '<div class="subnav-links">' +
@@ -379,7 +379,7 @@
       '<h2 class="section-heading">' + ICONS.book + '<span>Сводная таблица формул</span></h2>' +
       '<div class="table-wrap"><table><thead><tr><th>Тема</th><th>Формула</th><th>Условия применимости</th></tr></thead><tbody>' +
       REF.formulas.map(function (row) {
-        return '<tr><td><strong>' + escapeHtml(row.topic) + '</strong></td><td>' + row.formula + '</td><td>' + escapeHtml(row.cond) + '</td></tr>';
+        return '<tr><td><strong>' + row.topic + '</strong></td><td>' + row.formula + '</td><td>' + row.cond + '</td></tr>';
       }).join('') +
       '</tbody></table></div>' +
       '</section>' +
@@ -401,7 +401,7 @@
       '<h2 class="section-heading">' + ICONS.tasks + '<span>Как разбирать сложную задачу</span></h2>' +
       '<div class="card"><div class="card-body"><ol>' +
       REF.algorithm.map(function (step) {
-        return '<li>' + escapeHtml(step) + '</li>';
+        return '<li>' + step + '</li>';
       }).join('') +
       '</ol></div></div>' +
       '</section>' +
